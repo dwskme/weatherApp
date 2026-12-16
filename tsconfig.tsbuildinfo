@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/dailyforecast.tsx","./src/components/hourlystrip.tsx","./src/components/metricsgrid.tsx","./src/components/searchbar.tsx","./src/components/weathericon.tsx","./src/hooks/useweather.ts","./src/services/weatherapi.ts","./src/types/weather.ts"],"version":"5.9.3"}
